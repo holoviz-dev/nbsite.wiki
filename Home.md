@@ -25,7 +25,7 @@ Setting up HTTPS for AWS
 
 1. Go to AWS CloudFront and click ``Create distribution``
 2. Click ``Web: Get started``
-3. Set up origin domain name to point to S3 bucket, e.g. ``holoviews.org.s3.amazonaws.com``
+3. Set up origin domain name to point to S3 bucket but point to the actual endpoint, i.e. use ``http://holoviews.org.s3-website-eu-west-1.amazonaws.com`` instead of ``holoviews.org.s3.amazonaws.com`` (this ensures that subdirectories resolve correctly, e.g. ``holoviews.org/user_guide/`` vs. requiring ``holoviews.org/user_guide/index.html``)
 4. Set origin path to ``index.html``
 5. List alternate domain names (CNAMEs), e.g. holoviews.org and www.holoviews.org
 6. Select custom SSL certificate then request or import certificate with ACM
